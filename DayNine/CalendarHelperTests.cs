@@ -23,25 +23,26 @@ public class CalendarHelperTests
 {
     [Theory]
     [InlineData(1, 2025)]
+    // [InlineData(4, 2025)]
+    // [InlineData(2, 2025)]
+    // [InlineData(2, 2024)]
+    // [InlineData(2, 1900)]
     public void Test_Month_Year_inputs(int month, int year)
     {
         var calendarHelper = CalendarHelper.GetDaysInMonth(month, year);
 
         Assert.Equal(31, calendarHelper);
-        
-        
+       
     }
 
     [Theory]
     [InlineData(1, 0)]
+    
     public void Test_Month_Year_Invalidinputs(int month, int year)
 
     {
         Assert.Throws<ArgumentOutOfRangeException>(() => CalendarHelper.GetDaysInMonth(month, year));
-        
-
-        
-        
-        
+     
+      
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DayNine")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29426b689763af213076acf8a17aa3e657ef4379")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d7bcd25de5ec1811107f07156735bf376430188")]
 [assembly: System.Reflection.AssemblyProductAttribute("DayNine")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DayNine")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
