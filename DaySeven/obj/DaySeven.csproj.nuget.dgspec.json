@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj": {}
+    "c:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj": {}
   },
   "projects": {
-    "C:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj": {
+    "c:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj",
+        "projectUniqueName": "c:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj",
         "projectName": "DaySeven",
-        "projectPath": "C:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj",
+        "projectPath": "c:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\DaySeven.csproj",
         "packagesPath": "C:\\Users\\eugen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\obj\\",
+        "outputPath": "c:\\Users\\eugen\\Desktop\\Weekly-Challenge\\DaySeven\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -51,6 +51,16 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.12.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
